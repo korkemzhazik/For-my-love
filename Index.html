@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Для тебя❤️</title>
+<style>
+body{background:#1d1b3a;color:white;font:20px sans-serif;text-align:center;padding:20px;overflow-x:hidden}
+button{font-size:20px;padding:12px 30px;margin:8px;border:0;border-radius:30px;background:#ff8fab}
+img{width:100%;border-radius:16px;margin:8px 0}
+a{color:#ffb3c6}
+.cat{font-size:100px;animation:jump 1s infinite}
+.card{background:#322f5c;border-radius:16px;padding:16px;margin:12px 0}
+.pop{animation:show 1s both}
+@keyframes jump{50%{transform:translateY(-15px)}}
+@keyframes show{from{opacity:0;transform:translateY(30px)}}
+</style>
+
+<div id="ask">
+  <div class="cat">🥺</div>
+  <h2>С Новым годом! Проведёшь его вместе со мной?</h2>
+  <button onclick="yes()">Да 💖</button>
+  <button onclick="no()">Нет</button>
+  <div id="angry"></div>
+</div>
+
+<div id="love" hidden>
+  <h2 class="pop">Ураа! 🥳</h2>
+  <p class="pop">С Новым годом, мой любимы1!<br>
+  Спасибо что был со мной в 2026 году🫶🏻ВДаже в мои самые плохие дни ты всегда был рядом,и я это очень ценю. Подумать только через что мы прошли,и всё ещё рядом вместе любим друг друга❤️
+Никто мне не нужен кроме тебя одного,мне бы только тебя и всё и твоей любви ко мне. Я конечно может не сильна в этих признаниях и романтичной теме,но я люблю тебя больше чем ты думаешь,котик.
+Я буду любить тебя в этом новом году тоьько сильнее😈и беситьь тебя конечно тоже сильнее,покупай новые нервы. а так я правда сильня люблю тебя и буду любить тебя и выбирать до самой своей смерти,так давай проведем и 2027 вместе и все следующие годы?💝</p>
+
+  <h2>мои любимые моменты с 2026 именно с тобой ✨</h2>
+  <div class="card pop"> 1. Просмотр дорамы в RAVE </div>
+  <img class="pop" src="1.jpg">
+  <div class="card pop"> репосты посвященные друг другу</div>
+  <img class="pop" src="2.jpg">
+  <div class="card pop"> Первое признание от тебя</div>
+  <div class="card pop"> Игры по звонку с тобой</div>
+
+ <h2>Наши фотки 📸</h2>
+  <img class="pop" src="3.jpg">
+  <img class="pop" src="4.jpg">
+  <img class="pop" src="5.jpg">
+
+  <p><a href="https://open.spotify.com/track/6TBJkXHPhu3EsMk1bshwuI?si=x3SriwNCTvuJUceO0UwiYA&utm_source=copy-link" be my only love
+my only one
+그대를 보연
+기대고 싶어, 가지고 싶어
+이 사랑이라면 어설픈꿈
+도 어 뤄질질 것 같은데 </a></p>
+</div>
+
+<script>
+function no(){
+  document.getElementById('angry').innerHTML =
+    '<div class="cat">😾</div><p>ЧТО ЗНАЧИТ НЕТ?!</p>';
+}
+function yes(){
+  document.getElementById('ask').hidden = true;
+  document.getElementById('love').hidden = false;
+  for(let i=0;i<30;i++){
+    const h=document.createElement('div');
+    h.textContent='💖';
+    h.style.cssText='position:fixed;top:100%;pointer-events:none;left:'+Math.random()*90+'%';
+    document.body.append(h);
+    h.animate([{transform:'translateY(0)'},{transform:'translateY(-120vh)'}],
+      {duration:2000+Math.random()*3000,fill:'forwards'});
+  }
+}
+</script>
